@@ -1,0 +1,40 @@
+name: Update TW & US Dividend Feed
+
+on:
+  schedule:
+    # Twice daily at 08:15 and 20:15 Taiwan Time (00:15 and 12:15 UTC)
+    - cron: '15 0,12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-dividend-feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout target branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch latest TW & US Stock/ETF dividend schedules
+        run: python3 scripts/fetch_dividends_feed.py
+
+      - name: Commit & push updated dividend feed if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/dividends/dividends_feed.json
+          if git diff --cached --quiet; then
+            echo "No dividend feed changes detected."
+          else
+            git commit -m "chore(dividends): auto-update TW & US dividend feed [skip ci]"
+            git push origin HEAD:${{ github.ref_name }}
+          fi
