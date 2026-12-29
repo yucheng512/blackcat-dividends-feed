@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T12:55:01Z",
+  "quoteCount": 41,
+  "fxRates": {
+    "TWD": {
+      "rate": 1.0,
+      "prevRate": 1.0
+    },
+    "USD": {
+      "rate": 33.015,
+      "prevRate": 32.985
+    },
+    "CNY": {
+      "rate": 4.953,
+      "prevRate": 4.9523
+    },
+    "HKD": {
+      "rate": 4.2182,
+      "prevRate": 4.2081
+    },
+    "JPY": {
+      "rate": 0.2007,
+      "prevRate": 0.2038
+    },
+    "KRW": {
+      "rate": 0.0248,
+      "prevRate": 0.0248
+    }
+  },
+  "quotes": {
+    "台股:0050": {
+      "market": "台股",
+      "symbol": "0050",
+      "name": "元大台灣50",
+      "currency": "TWD",
+      "price": 90.8,
+      "prevClose": 88.85,
+      "asOf": ""
+    },
+    "台股:00981A": {
+      "market": "台股",
+      "symbol": "00981A",
+      "name": "主動統一台股增長",
+      "currency": "TWD",
+      "price": 20.41,
+      "prevClose": 19.37,
+      "asOf": ""
+    },
+    "台股:0056": {
+      "market": "台股",
+      "symbol": "0056",
+      "name": "元大高股息",
+      "currency": "TWD",
+      "price": 45.62,
+      "prevClose": 44.66,
+      "asOf": ""
+    },
+    "台股:00878": {
+      "market": "台股",
+      "symbol": "00878",
+      "name": "國泰永續高股息",
+      "currency": "TWD",
+      "price": 28.27,
+      "prevClose": 27.62,
+      "asOf": ""
+    },
+    "台股:00919": {
+      "market": "台股",
+      "symbol": "00919",
+      "name": "群益台灣精選高息",
+      "currency": "TWD",
+      "price": 26.3,
+      "prevClose": 25.97,
+      "asOf": ""
+    },
+    "台股:00929": {
+      "market": "台股",
+      "symbol": "00929",
+      "name": "復華台灣科技優息",
+      "currency": "TWD",
+      "price": 23.45,
+      "prevClose": 22.94,
+      "asOf": ""
+    },
+    "台股:006208": {
+      "market": "台股",
+      "symbol": "006208",
+      "name": "富邦台50",
+      "currency": "TWD",
+      "price": 204.3,
+      "prevClose": 199.9,
+      "asOf": ""
+    },
+    "台股:00713": {
+      "market": "台股",
+      "symbol": "00713",
+      "name": "元大台灣高息低波",
+      "currency": "TWD",
+      "price": 57.85,
+      "prevClose": 57.45,
+      "asOf": ""
+    },
+    "台股:2330": {
+      "market": "台股",
+      "symbol": "2330",
+      "name": "台積電",
+      "currency": "TWD",
+      "price": 2140.0,
+      "prevClose": 2120.0,
+      "asOf": ""
+    },
+    "台股:2317": {
+      "market": "台股",
+      "symbol": "2317",
+      "name": "鴻海",
+      "currency": "TWD",
+      "price": 229.0,
+      "prevClose": 223.0,
+      "asOf": ""
+    },
+    "台股:2454": {
+      "market": "台股",
+      "symbol": "2454",
+      "name": "聯發科",
+      "currency": "TWD",
+      "price": 3675.0,
+      "prevClose": 3475.0,
+      "asOf": ""
+    },
+    "台股:2881": {
+      "market": "台股",
+      "symbol": "2881",
+      "name": "富邦金",
+      "currency": "TWD",
+      "price": 126.5,
+      "prevClose": 122.5,
+      "asOf": ""
+    },
+    "台股:2882": {
+      "market": "台股",
+      "symbol": "2882",
+      "name": "國泰金",
+      "currency": "TWD",
+      "price": 94.3,
+      "prevClose": 92.9,
+      "asOf": ""
+    },
+    "美股:VTI": {
+      "market": "美股",
+      "symbol": "VTI",
+      "name": "Vanguard整體股市ETF",
+      "currency": "USD",
+      "price": 363.99,
+      "prevClose": 364.72,
+      "asOf": ""
+    },
+    "美股:VXUS": {
+      "market": "美股",
+      "symbol": "VXUS",
+      "name": "Vanguard總體國際股市ETF",
+      "currency": "USD",
+      "price": 78.11,
+      "prevClose": 78.5,
+      "asOf": ""
+    },
+    "美股:VOO": {
+      "market": "美股",
+      "symbol": "VOO",
+      "name": "Vanguard標普500指數ETF",
+      "currency": "USD",
+      "price": 679.22,
+      "prevClose": 680.68,
+      "asOf": ""
+    },
+    "美股:VT": {
+      "market": "美股",
+      "symbol": "VT",
+      "name": "Vanguard全世界股票ETF",
+      "currency": "USD",
+      "price": 150.49,
+      "prevClose": 150.92,
+      "asOf": ""
+    },
+    "美股:QQQ": {
+      "market": "美股",
+      "symbol": "QQQ",
+      "name": "Invesco納斯達克100指數ETF",
+      "currency": "USD",
+      "price": 678.67,
+      "prevClose": 680.84,
+      "asOf": ""
+    },
+    "美股:SPY": {
+      "market": "美股",
+      "symbol": "SPY",
+      "name": "SPDR標普500指數ETF",
+      "currency": "USD",
+      "price": 738.58,
+      "prevClose": 740.23,
+      "asOf": ""
+    },
+    "美股:AAPL": {
+      "market": "美股",
+      "symbol": "AAPL",
+      "name": "Apple 蘋果",
+      "currency": "USD",
+      "price": 343.76,
+      "prevClose": 345.67,
+      "asOf": ""
+    },
+    "美股:NVDA": {
+      "market": "美股",
+      "symbol": "NVDA",
+      "name": "NVIDIA 輝達",
+      "currency": "USD",
+      "price": 141.85,
+      "prevClose": 141.83,
+      "asOf": ""
+    },
+    "美股:MSFT": {
+      "market": "美股",
+      "symbol": "MSFT",
+      "name": "Microsoft 微軟",
+      "currency": "USD",
+      "price": 463.73,
+      "prevClose": 466.63,
+      "asOf": ""
+    },
+    "美股:TSLA": {
+      "market": "美股",
+      "symbol": "TSLA",
+      "name": "Tesla 特斯拉",
+      "currency": "USD",
+      "price": 385.83,
+      "prevClose": 393.52,
+      "asOf": ""
+    },
+    "美股:TSM": {
+      "market": "美股",
+      "symbol": "TSM",
+      "name": "台積電 ADR",
+      "currency": "USD",
+      "price": 348.03,
+      "prevClose": 348.11,
+      "asOf": ""
+    },
+    "中國基金:008888": {
+      "market": "中國基金",
+      "symbol": "008888",
+      "name": "華夏國證半導體芯片ETF聯接C",
+      "currency": "CNY",
+      "price": 1.3644,
+      "prevClose": 1.3553,
+      "asOf": "2026-12-29"
+    },
+    "中國基金:007301": {
+      "market": "中國基金",
+      "symbol": "007301",
+      "name": "國聯安中證全指半導體產品與設備ETF聯接C",
+      "currency": "CNY",
+      "price": 2.8121,
+      "prevClose": 2.793,
+      "asOf": "2026-12-29"
+    },
+    "中國基金:011613": {
+      "market": "中國基金",
+      "symbol": "011613",
+      "name": "華夏科創50ETF聯接C",
+      "currency": "CNY",
+      "price": 0.976,
+      "prevClose": 0.993,
+      "asOf": "2026-12-28"
+    },
+    "陸股:600519": {
+      "market": "陸股",
+      "symbol": "600519",
+      "name": "貴州茅台",
+      "currency": "CNY",
+      "price": 1532.0,
+      "prevClose": 1528.0,
+      "asOf": ""
+    },
+    "陸股:300750": {
+      "market": "陸股",
+      "symbol": "300750",
+      "name": "寧德時代",
+      "currency": "CNY",
+      "price": 206.71,
+      "prevClose": 208.88,
+      "asOf": ""
+    },
+    "陸股:510300": {
+      "market": "陸股",
+      "symbol": "510300",
+      "name": "華泰柏瑞滬深300ETF",
+      "currency": "CNY",
+      "price": 3.988,
+      "prevClose": 3.971,
+      "asOf": ""
+    },
+    "港股:0700": {
+      "market": "港股",
+      "symbol": "0700",
+      "name": "騰訊控股",
+      "currency": "HKD",
+      "price": 348.2,
+      "prevClose": 351.8,
+      "asOf": ""
+    },
+    "港股:9988": {
+      "market": "港股",
+      "symbol": "9988",
+      "name": "阿里巴巴-W",
+      "currency": "HKD",
+      "price": 80.9,
+      "prevClose": 81.2,
+      "asOf": ""
+    },
+    "港股:3690": {
+      "market": "港股",
+      "symbol": "3690",
+      "name": "美團-W",
+      "currency": "HKD",
+      "price": 68.8,
+      "prevClose": 69.8,
+      "asOf": ""
+    },
+    "港股:2800": {
+      "market": "港股",
+      "symbol": "2800",
+      "name": "盈富基金",
+      "currency": "HKD",
+      "price": 22.66,
+      "prevClose": 22.54,
+      "asOf": ""
+    },
+    "日股:7203": {
+      "market": "日股",
+      "symbol": "7203",
+      "name": "豐田汽車 (Toyota)",
+      "currency": "JPY",
+      "price": 3554.0,
+      "prevClose": 3551.0,
+      "asOf": ""
+    },
+    "日股:6758": {
+      "market": "日股",
+      "symbol": "6758",
+      "name": "索尼集團 (Sony)",
+      "currency": "JPY",
+      "price": 4261.0,
+      "prevClose": 4233.0,
+      "asOf": ""
+    },
+    "日股:8058": {
+      "market": "日股",
+      "symbol": "8058",
+      "name": "三菱商事 (Mitsubishi)",
+      "currency": "JPY",
+      "price": 5192.0,
+      "prevClose": 5120.0,
+      "asOf": ""
+    },
+    "日股:9983": {
+      "market": "日股",
+      "symbol": "9983",
+      "name": "迅銷 (Fast Retailing)",
+      "currency": "JPY",
+      "price": 76110.0,
+      "prevClose": 75420.0,
+      "asOf": ""
+    },
+    "韓股:005930": {
+      "market": "韓股",
+      "symbol": "005930",
+      "name": "三星電子 (Samsung)",
+      "currency": "KRW",
+      "price": 181100.0,
+      "prevClose": 178700.0,
+      "asOf": ""
+    },
+    "韓股:000660": {
+      "market": "韓股",
+      "symbol": "000660",
+      "name": "SK海力士 (SK Hynix)",
+      "currency": "KRW",
+      "price": 1157000.0,
+      "prevClose": 1134000.0,
+      "asOf": ""
+    },
+    "韓股:005380": {
+      "market": "韓股",
+      "symbol": "005380",
+      "name": "現代汽車 (Hyundai)",
+      "currency": "KRW",
+      "price": 318000.0,
+      "prevClose": 311000.0,
+      "asOf": ""
+    }
+  }
+}
