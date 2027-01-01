@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T19:57:57Z",
+  "updatedAt": "2027-01-01T07:10:39Z",
   "quoteCount": 41,
   "fxRates": {
     "TWD": {
@@ -8,24 +8,24 @@
       "prevRate": 1.0
     },
     "USD": {
-      "rate": 33.112,
-      "prevRate": 33.006
+      "rate": 33.114,
+      "prevRate": 33.0668
     },
     "CNY": {
-      "rate": 4.9726,
-      "prevRate": 4.9644
+      "rate": 4.9747,
+      "prevRate": 4.9733
     },
     "HKD": {
-      "rate": 4.2274,
-      "prevRate": 4.2105
+      "rate": 4.2279,
+      "prevRate": 4.2167
     },
     "JPY": {
-      "rate": 0.2011,
-      "prevRate": 0.2028
+      "rate": 0.2013,
+      "prevRate": 0.2036
     },
     "KRW": {
       "rate": 0.0249,
-      "prevRate": 0.0249
+      "prevRate": 0.0248
     }
   },
   "quotes": {
@@ -151,7 +151,7 @@
       "symbol": "VTI",
       "name": "Vanguard整體股市ETF",
       "currency": "USD",
-      "price": 355.66,
+      "price": 356.39,
       "prevClose": 359.52,
       "asOf": ""
     },
@@ -160,7 +160,7 @@
       "symbol": "VXUS",
       "name": "Vanguard總體國際股市ETF",
       "currency": "USD",
-      "price": 77.205,
+      "price": 77.275,
       "prevClose": 77.57,
       "asOf": ""
     },
@@ -169,7 +169,7 @@
       "symbol": "VOO",
       "name": "Vanguard標普500指數ETF",
       "currency": "USD",
-      "price": 663.815,
+      "price": 665.01,
       "prevClose": 670.86,
       "asOf": ""
     },
@@ -178,7 +178,7 @@
       "symbol": "VT",
       "name": "Vanguard全世界股票ETF",
       "currency": "USD",
-      "price": 147.713,
+      "price": 148.18,
       "prevClose": 148.98,
       "asOf": ""
     },
@@ -187,7 +187,7 @@
       "symbol": "QQQ",
       "name": "Invesco納斯達克100指數ETF",
       "currency": "USD",
-      "price": 661.16,
+      "price": 662.52,
       "prevClose": 669.63,
       "asOf": ""
     },
@@ -196,7 +196,7 @@
       "symbol": "SPY",
       "name": "SPDR標普500指數ETF",
       "currency": "USD",
-      "price": 721.95,
+      "price": 723.41,
       "prevClose": 729.61,
       "asOf": ""
     },
@@ -205,7 +205,7 @@
       "symbol": "AAPL",
       "name": "Apple 蘋果",
       "currency": "USD",
-      "price": 336.82,
+      "price": 337.33,
       "prevClose": 339.98,
       "asOf": ""
     },
@@ -214,7 +214,7 @@
       "symbol": "NVDA",
       "name": "NVIDIA 輝達",
       "currency": "USD",
-      "price": 134.535,
+      "price": 134.85,
       "prevClose": 136.67,
       "asOf": ""
     },
@@ -223,7 +223,7 @@
       "symbol": "MSFT",
       "name": "Microsoft 微軟",
       "currency": "USD",
-      "price": 455.97,
+      "price": 457.31,
       "prevClose": 462.17,
       "asOf": ""
     },
@@ -232,7 +232,7 @@
       "symbol": "TSLA",
       "name": "Tesla 特斯拉",
       "currency": "USD",
-      "price": 389.04,
+      "price": 389.99,
       "prevClose": 387.54,
       "asOf": ""
     },
@@ -241,7 +241,7 @@
       "symbol": "TSM",
       "name": "台積電 ADR",
       "currency": "USD",
-      "price": 338.25,
+      "price": 339.09,
       "prevClose": 341.38,
       "asOf": ""
     },
@@ -278,7 +278,7 @@
       "name": "貴州茅台",
       "currency": "CNY",
       "price": 1568.0,
-      "prevClose": 1532.0,
+      "prevClose": 1568.0,
       "asOf": ""
     },
     "陸股:300750": {
@@ -305,7 +305,7 @@
       "name": "騰訊控股",
       "currency": "HKD",
       "price": 350.6,
-      "prevClose": 352.8,
+      "prevClose": 349.0,
       "asOf": ""
     },
     "港股:9988": {
@@ -314,7 +314,7 @@
       "name": "阿里巴巴-W",
       "currency": "HKD",
       "price": 81.4,
-      "prevClose": 81.6,
+      "prevClose": 81.05,
       "asOf": ""
     },
     "港股:3690": {
@@ -323,7 +323,7 @@
       "name": "美團-W",
       "currency": "HKD",
       "price": 70.05,
-      "prevClose": 69.75,
+      "prevClose": 69.9,
       "asOf": ""
     },
     "港股:2800": {
