@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T07:10:39Z",
+  "updatedAt": "2027-01-01T19:59:18Z",
   "quoteCount": 41,
   "fxRates": {
     "TWD": {
@@ -332,7 +332,7 @@
       "name": "盈富基金",
       "currency": "HKD",
       "price": 22.92,
-      "prevClose": 22.66,
+      "prevClose": 22.9,
       "asOf": ""
     },
     "日股:7203": {
